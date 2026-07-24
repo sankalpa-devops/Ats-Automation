@@ -5,3 +5,11 @@ my-app/
 env.txt 
 ats_backend/.env 
 .env 
+
+# Ignore env files
+ats_frontend/.env
+ats_backend/.env
+
+# Or safer (ignore all env files)
+.env
+*.env
